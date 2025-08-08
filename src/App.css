@@ -1,0 +1,20 @@
+.formulario {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ebd5a6;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.principal {
+    font-size: 25px;
+    color: black;
+    font-weight: bold;
+}
+
+.pessoal {
+    /* background: black; */
+}
+

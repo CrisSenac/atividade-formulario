@@ -7,6 +7,7 @@ function App() {
   return (
     <div>
       <FormularioAtv/>
+      <App.css/>
     </div>
   )
 }
